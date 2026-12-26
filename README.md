@@ -1,5 +1,9 @@
 # Desktop Mate en Hyprland
 
+## Estado de la versión 1.0
+
+La versión 1.0 reúne las funciones principales de la integración: mascota flotante, clics que atraviesan la zona transparente e inicio desde Steam. Los clics se comprobaron en CachyOS con Hyprland 0.57.2. El tamaño adaptable sigue siendo opcional y experimental.
+
 Complemento experimental de Hyprland para usar Desktop Mate como una mascota flotante sobre el escritorio. El personaje recibe los clics sobre su silueta y las zonas transparentes dejan usar las aplicaciones de debajo.
 
 | Función | Comportamiento |
