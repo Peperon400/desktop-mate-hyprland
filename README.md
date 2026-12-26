@@ -1,5 +1,7 @@
 # Desktop Mate en Hyprland
 
+**Desarrollado y probado en CachyOS con Hyprland y SekaiPop (Quickshell).** Incluye un ajuste opcional para que la barra de SekaiPop ignore la mascota en el indicador de ventana activa.
+
 ## Estado de la versión 1.0
 
 La versión 1.0 reúne las funciones principales de la integración: mascota flotante, clics que atraviesan la zona transparente e inicio desde Steam. Los clics se comprobaron en CachyOS con Hyprland 0.57.2. El tamaño adaptable sigue siendo opcional y experimental.
