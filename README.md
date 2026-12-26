@@ -1,5 +1,7 @@
 # Desktop Mate en Hyprland
 
+**SekaiPop no es un requisito.** Si usas Hyprland sin SekaiPop, sigue la instalación habitual y omite el script `ocultar-desktop-mate-sekaipop.py`. Ese script solo modifica el indicador de ventana activa de la barra de SekaiPop.
+
 **Desarrollado y probado en CachyOS con Hyprland y SekaiPop (Quickshell).** Incluye un ajuste opcional para que la barra de SekaiPop ignore la mascota en el indicador de ventana activa.
 
 ## Estado de la versión 1.0
