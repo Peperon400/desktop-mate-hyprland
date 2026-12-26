@@ -66,3 +66,7 @@ Para activarlo, cierra Steam y ejecuta `bash activar-en-steam.sh --adaptable`. A
 El repositorio contiene el código de integración y su documentación. Los avatares, el juego, el parche de Desktop Mate y GE‑Proton se obtienen de sus respectivos autores.
 
 Licencia del código de integración: [GPL-3.0-or-later](LICENSE).
+
+## Asistencia en el desarrollo
+
+La integración se desarrolló con ayuda de Codex (OpenAI) en la implementación, la depuración, las pruebas locales y la documentación. Peperon400 probó en su equipo la interacción con la mascota y los clics sobre las aplicaciones de debajo.
